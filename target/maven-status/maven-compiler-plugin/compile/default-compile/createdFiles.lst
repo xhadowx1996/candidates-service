@@ -1,0 +1,17 @@
+com\example\candidates\dto\ClientRequest.class
+com\example\candidates\dto\LoginRequest.class
+com\example\candidates\security\JwtUtil.class
+com\example\candidates\controller\ClientController.class
+com\example\candidates\repository\ClientRepository.class
+com\example\candidates\dto\ClientMetricsDto.class
+com\example\candidates\entity\Client.class
+com\example\candidates\config\SecurityConfig.class
+com\example\candidates\dto\ClientResponse.class
+com\example\candidates\CandidatesServiceApplication.class
+com\example\candidates\security\JwtAuthenticationFilter.class
+com\example\candidates\controller\AuthController.class
+com\example\candidates\service\impl\ClientServiceImpl.class
+com\example\candidates\exception\GlobalExceptionHandler.class
+com\example\candidates\exception\BusinessException.class
+com\example\candidates\service\ClientService.class
+com\example\candidates\dto\LoginResponse.class
