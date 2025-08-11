@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>API Docs</title>
+    <link rel="stylesheet" type="text/css" href="/webjars/swagger-ui/swagger-ui.css" />
+    <style>
+        .jwt-box {
+            display: flex; gap: 8px; align-items: center;
+            margin-right: 16px;
+        }
+        .jwt-input {
+            min-width: 380px; height: 34px; padding: 6px 8px; border-radius: 4px; border: 1px solid #444;
+            background: #111; color: #eee;
+        }
+        .jwt-btn {
+            height: 34px; padding: 0 10px; border-radius: 4px; border: 1px solid #444; background: #222; color: #eee; cursor: pointer;
+        }
+        .swagger-ui .topbar .wrapper { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+        .swagger-ui .topbar .download-url-wrapper { order: 2; }
+        .swagger-ui .topbar .jwt-box { order: 1; }
+    </style>
+</head>
+<body>
+<div id="swagger-ui"></div>
+
+<script src="/webjars/swagger-ui/swagger-ui-bundle.js"></script>
+<script src="/webjars/swagger-ui/swagger-ui-standalone-preset.js"></script>
+<script src="./swagger-initializer.js"></script>
+</body>
+</html>
